@@ -1,0 +1,6 @@
+Control,Folds,Mean fold maximum |AB−BA|,Minimum,Maximum,Declared-rule result
+Trained raw ordered network,10,55.86,51.79,63.82,Diagnostic
+Trained final symmetrised predictor,10,0.0,0.0,0.0,PASS
+Random-weight raw ordered control,10,0.001506,0.001502,0.001508,Diagnostic
+Random-weight final symmetrised control,10,0.0,0.0,0.0,PASS
+Toy asymmetric positive control,10,20990.0,20990.0,20990.0,Diagnostic

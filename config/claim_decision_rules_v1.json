@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "state_machine": {
+    "artifact_status": ["PASS", "FAIL"],
+    "claim_decision": ["PERMIT", "DOWNGRADE", "NOT_ASSESSABLE"],
+    "artifact_fail_behavior": "Do not calculate formal metrics and do not emit a claim decision."
+  },
+  "claims": {
+    "external_unseen_drug_performance": {
+      "required_evidence": [
+        "target_population_scope",
+        "identity_policy",
+        "component_exposure_complete",
+        "reporting_functionals_complete",
+        "prediction_manifest_hashes_complete",
+        "training_manifest_hashes_complete"
+      ],
+      "downgrade_if": [
+        {
+          "field": "target_population_scope",
+          "operator": "not_equal",
+          "value": "FULL_UNSELECTED_SCREEN",
+          "reason_code": "FEATURE_ELIGIBLE_TARGET_POPULATION"
+        },
+        {
+          "field": "all_components_unseen_drug_fraction",
+          "operator": "less_than",
+          "value": 1.0,
+          "reason_code": "COMPONENT_EXPOSURE_HETEROGENEITY"
+        },
+        {
+          "field": "source_training_parent_self_pairs",
+          "operator": "greater_than",
+          "value": 0,
+          "reason_code": "SOURCE_TRAINING_CONTAINS_PARENT_IDENTITY_SELF_PAIRS"
+        },
+        {
+          "field": "prospective_case_freeze",
+          "operator": "not_equal",
+          "value": true,
+          "reason_code": "RETROSPECTIVE_CASE"
+        }
+      ],
+      "permit_wording": "Performance for unseen drugs on the full unselected target screen under component-consistent exposure.",
+      "downgraded_wording": "Retrospective performance on the feature-eligible repaired O'Neil cohort, conditional on parent identity, component task-training-manifest exposure, reporting functional, and retained prediction lineage.",
+      "not_assessable_wording": "The requested unseen-drug claim is not assessable from the retained artefacts."
+    },
+    "bounded_retrospective_component_conditional_performance": {
+      "required_evidence": [
+        "target_population_scope",
+        "identity_policy",
+        "component_exposure_complete",
+        "reporting_functionals_complete",
+        "prediction_manifest_hashes_complete",
+        "training_manifest_hashes_complete"
+      ],
+      "downgrade_if": [],
+      "permit_wording": "Retrospective performance on the feature-eligible repaired O'Neil cohort, conditional on parent identity, component task-training-manifest exposure, reporting functional, and retained prediction lineage.",
+      "downgraded_wording": "A narrower retrospective description is required.",
+      "not_assessable_wording": "The bounded retrospective claim is not assessable from the retained artefacts."
+    }
+  }
+}

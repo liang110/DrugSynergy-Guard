@@ -1,0 +1,5 @@
+Split family,Manifest population / feature scope,Manifests,Training/source scope,Evaluations,Reclassified,Fraction / role
+leave_cell,prior feature-restricted manifest population,10,distinct from primary random-split source population,"209,870","33,213",15.83%; SUPPORTING stress
+leave_drug,prior feature-restricted manifest population,10,distinct from primary random-split source population,"209,870","47,786",22.77%; SUPPORTING stress
+leave_pair,prior feature-restricted manifest population,10,distinct from primary random-split source population,"209,870","35,764",17.04%; SUPPORTING stress
+random,prior feature-restricted random manifests,10,not the primary random-split manifests,"209,870","33,231",15.83%; SUPPORTING stress

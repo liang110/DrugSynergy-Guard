@@ -1,0 +1,8 @@
+# Do not change evidence bytes on checkout
+* -text
+*.py -text
+*.md -text
+*.csv -text
+*.tsv -text
+*.json -text
+*.png binary

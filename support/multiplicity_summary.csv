@@ -1,0 +1,13 @@
+group_id,model,partition_seed,model_seed,multiplicity,n_unique_triplets
+deepdds__partition_7__model_42,deepdds,7,42,2,146739
+deepdds__partition_17__model_42,deepdds,17,42,2,146732
+deepdds__partition_29__model_42,deepdds,29,42,2,146798
+deepdds__partition_42__model_17,deepdds,42,17,2,146800
+deepdds__partition_42__model_42,deepdds,42,42,2,146800
+deepdds__partition_42__model_73,deepdds,42,73,2,146800
+deepdds__partition_73__model_42,deepdds,73,42,2,146745
+rf__partition_7__model_42,rf,7,42,2,146739
+rf__partition_17__model_42,rf,17,42,2,146732
+rf__partition_29__model_42,rf,29,42,2,146798
+rf__partition_42__model_42,rf,42,42,2,146800
+rf__partition_73__model_42,rf,73,42,2,146745

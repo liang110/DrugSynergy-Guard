@@ -1,0 +1,6 @@
+check	status	observed
+target_parent_identity	PASS	20987
+training_manifests	PASS	10
+prediction_files	PASS	20
+target_manifest_evaluations	PASS	209870
+prediction_key_and_truth_alignment	PASS	20987

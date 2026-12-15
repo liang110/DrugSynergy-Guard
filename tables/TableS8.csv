@@ -1,0 +1,7 @@
+Model,Metric,Groups,Replicates per group,Median group lower endpoint,Median group upper endpoint,Envelope lower endpoint,Envelope upper endpoint,Resampling unit
+DeepDDS,drug-macro MAE,7,2000,9.606,10.998,9.502,11.187,held_out_focal_drug
+DeepDDS,record-weighted PCC,7,2000,0.216,0.361,0.192,0.376,held_out_focal_drug
+DeepDDS,equal-drug RMSE,7,2000,14.054,16.103,13.954,16.34,held_out_focal_drug
+RF,drug-macro MAE,5,2000,9.012,10.402,8.912,10.608,held_out_focal_drug
+RF,record-weighted PCC,5,2000,0.26,0.381,0.246,0.393,held_out_focal_drug
+RF,equal-drug RMSE,5,2000,13.637,15.611,13.48,15.751,held_out_focal_drug

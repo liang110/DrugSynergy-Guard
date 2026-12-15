@@ -1,0 +1,19 @@
+# Private evidence and manuscript copies must never be staged.
+private/
+*.docx
+*.doc
+.env*
+*.pem
+*.key
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+data/
+reports/
+results_revision/
+*.zip
+*.tar*
+*.parquet
+Thumbs.db
