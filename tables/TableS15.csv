@@ -1,7 +1,0 @@
-Cohort state,Records,Direct relation,Evidence role,Interpretation boundary
-Selected DrugComb ALMANAC rows,311604,Selected DrugComb block-level aggregate-Loewe records before score filtering,Preprocessing audit,Not the declared model source table
-In-range DrugComb ALMANAC rows,311526,311604 minus 78 rows below -100,Preprocessing audit,Retained before median aggregation
-Harmonised ALMANAC median blocks,299470,"Median aggregation of 311526 in-range rows by canonical pair, cell, study, metric and dataset",Preprocessing audit,Dose conditions are not aggregation keys; matching schedules were not verified
-Declared ALMANAC model-training source table,239613,Complete declared source used by the retained manifests,Primary source provenance,No retained row-level crosswalk to the harmonised aggregate product; the numerical difference is not a verified serial filtering count
-Primary component training subset,194086 or 194087,81% split-specific subset of the 239613-record declared source table,Primary source provenance,Contains 76-83 of the 97 full-source parent-identity self-pairs
-Complementary component test subset,45527 or 45526,239613 minus the component training count,Primary source provenance,Contains the remaining 14-21 of the 97 full-source parent-identity self-pairs

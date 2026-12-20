@@ -1,5 +1,0 @@
-Drug-level state relative to repaired ALMANAC source,Unique O'Neil parent drugs,Target triplets,Interpretation
-Seen,20,4464,"Both target drugs are source-seen; includes pair/cell/triplet subcategories"
-Unseen,18,16523,"Targets contain at least one unseen drug; unique-drug count is not a target denominator"
-Exactly one unseen,NA,11231,"One target drug seen and one unseen"
-Both unseen,NA,5292,"Both target drugs unseen"
